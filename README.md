@@ -1,3 +1,5 @@
 # gitflowtop
 
-Alteração deita direto no GITHUB.
+Alteração feita direto no GITHUB.
+
+Bug resolvido!
